@@ -37,7 +37,7 @@ UI/UX designer, DevOps, backend developers, frontend developer,
 QA tester, technical writer.
 
 ## Lab 4: Online Bookstore Use Case Diagram
-![Bookstore use case diagram](22312037_lab4_part1.drawio (2).png)
+![Bookstore use case diagram](22312037_lab4_part1.drawio.png)
 
 **Actors**
 - Customer: browses and searches for books.
